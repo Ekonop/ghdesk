@@ -183,7 +183,7 @@ def normalize_target(text: str) -> str:
         return DEFAULT_URL
     if raw.startswith(("http://", "https://")):
         return raw
-    if re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", raw):
+    if re.fullmatch(r"[A-Za-z0-9_-]+/[A-Za-z0-9_.-]+", raw):
         return f"https://github.com/{raw}"
     if "." in raw and " " not in raw:
         return f"https://{raw}"
