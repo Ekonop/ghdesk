@@ -1,0 +1,29 @@
+[Desktop Entry]
+Type=Application
+Name=GitHub
+GenericName=GitHub Desktop Wrapper
+Comment=Native WebKit2GTK GitHub client with system tray, live notifications, quick jump, and browser OAuth
+Exec=@BIN_DIR@/ghdesk %u
+TryExec=@BIN_DIR@/ghdesk
+Icon=ghdesk
+Terminal=false
+Categories=Development;RevisionControl;
+Keywords=git;issues;pull requests;repositories;code;notifications;
+StartupNotify=true
+StartupWMClass=ghdesk
+Actions=Issues;PullRequests;Notifications;
+
+[Desktop Action Issues]
+Name=Issues
+Exec=@BIN_DIR@/ghdesk https://github.com/issues
+Icon=ghdesk
+
+[Desktop Action PullRequests]
+Name=Pull Requests
+Exec=@BIN_DIR@/ghdesk https://github.com/pulls
+Icon=ghdesk
+
+[Desktop Action Notifications]
+Name=Notifications
+Exec=@BIN_DIR@/ghdesk https://github.com/notifications
+Icon=ghdesk
