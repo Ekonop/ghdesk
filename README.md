@@ -2,6 +2,17 @@
 
 ![Platform](https://img.shields.io/badge/platform-Linux-1f2937?style=flat-square) ![UI](https://img.shields.io/badge/UI-GTK3%20%2B%20WebKit2GTK-0f766e?style=flat-square) ![Python](https://img.shields.io/badge/python-PyGObject-0284c7?style=flat-square)
 
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/architecture-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="docs/assets/architecture-light.svg" />
+    <img src="docs/assets/architecture-dark.svg" width="900" alt="Lightweight native WebKit2GTK wrapper for GitHub on Linux with gh CLI OAuth integration, live unread notifications, and Ctrl+K Quick Jump." />
+  </picture>
+  <br />
+  <sub>Generated from <a href="diagrams/architecture.motion"><code>diagrams/architecture.motion</code></a> using <a href="https://github.com/Ekonop/readme-motion">readme-motion</a>.</sub>
+</p>
+
 Lightweight native WebKit2GTK desktop wrapper for GitHub on Linux.
 
 ## Features

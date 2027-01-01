@@ -1,0 +1,22 @@
+diagram flow
+name architecture
+title ghdesk Architecture
+desc Lightweight native WebKit2GTK wrapper for GitHub on Linux with gh CLI OAuth integration, live unread notifications, and Ctrl+K Quick Jump.
+band Linux native · GTK3 · WebKit2GTK
+accent #0f766e
+speed 1.0
+
+node ui "GTK3 + Tray" col=0 icon=browser tag="WebKit2GTK 4.1"
+  item "Persistent cookies.sqlite"
+  item "Ctrl+K Quick Jump palette"
+
+node app "ghdesk Core" col=1 icon=bolt tag="single-instance"
+  item "gh CLI OAuth integration"
+  item "60s notification poller"
+
+node gh "GitHub" col=2 icon=globe tag="API + Web"
+  item "If-Modified-Since polling"
+  item "External links → xdg-open"
+
+link ui app "actions & badges" sub="libnotify alerts" style=bi tone=signal
+link app gh "HTTPS + API" sub="GET /notifications" style=bi tone=media
