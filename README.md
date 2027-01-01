@@ -1,5 +1,7 @@
 # ghdesk
 
+![Platform](https://img.shields.io/badge/platform-Linux-1f2937?style=flat-square) ![UI](https://img.shields.io/badge/UI-GTK3%20%2B%20WebKit2GTK-0f766e?style=flat-square) ![Python](https://img.shields.io/badge/python-PyGObject-0284c7?style=flat-square)
+
 Lightweight native WebKit2GTK desktop wrapper for GitHub on Linux.
 
 ## Features
